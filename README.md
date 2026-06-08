@@ -1,4 +1,6 @@
-# Ravi Singh
+# Ravi Prakash Singh
+Engineering softwares is my passion. I'm continously improving myself in linux system programming, multi-node parallel computation, 3d graphics rendering, and scientific/engineering simulations.
+I've very limited resources and financing but I'll make it.
 
 ## Key Projects
 #### [Spectrum Graphics Engine (SGE)](https://github.com/ravi688/VulkanRenderer) // Owner and the only developer/maintainer of the project
@@ -51,7 +53,7 @@
 - [x] Compiler Frontend Design and Implementation (Parsing, IR Codegen)
 
 ## TODO
-- [ ] Fine-grain Multi-threading, and Multi-threaded data structures and algorithms ([Repo](https://github.com/ravi688/AsyncProgCpp))
+- [ ] Fine-grain Multi-threading, and Multi-threaded data structures and algorithms
 - [ ] Advanced Linear Algebra and relavant numerical computations (Machine Learning algorithms)
 - [ ] Multivariable Calculus, ODE, PDE, and relavant numerical computations (Solvers, Jacobians)
 - [ ] Scientific Computing and ML/AI Fundamentals
