@@ -53,7 +53,7 @@ I've very limited resources and financing but I'll make it.
 - [x] Compiler Frontend Design and Implementation (Parsing, IR Codegen)
 
 ## TODO
-- [ ] Fine-grain Multi-threading, and Multi-threaded data structures and algorithms
+- [x] Fine-grain Multi-threading, and Multi-threaded data structures and algorithms
 - [ ] Advanced Linear Algebra and relavant numerical computations (Machine Learning algorithms)
 - [ ] Multivariable Calculus, ODE, PDE, and relavant numerical computations (Solvers, Jacobians)
 - [ ] Scientific Computing and ML/AI Fundamentals
